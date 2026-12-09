@@ -218,6 +218,17 @@ main > .info-card:nth-child(2) p {
     outline-offset: 3px;
 }
 
+@media (min-width: 681px) {
+    #about-me {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #about-me .scroll-to-contact-button {
+        margin-block: auto;
+    }
+}
+
 @media (max-width: 680px) {
     #main-header {
         padding-inline: 1.25rem;
